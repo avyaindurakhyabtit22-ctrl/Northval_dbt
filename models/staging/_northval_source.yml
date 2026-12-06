@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: northval
+    description: Raw CSV exports from the Northval shop, uploaded to Databricks.
+    schema: northval_raw
+
+    tables:
+      - name: raw_customers
+        identifier: raw_customers_1
+        description: One row per customer account.
+
+      - name: raw_orders
+        identifier: raw_orders_1
+        description: One row per order. Status text is not clean (mixed case, spaces).
+
+      - name: raw_order_items
+        identifier: raw_order_items_1
+        description: One row per product line in an order. Prices are in cents.
+
+      - name: raw_payments
+        identifier: raw_payments_1
+        description: One row per payment attempt, including failed ones. Amounts are in cents.

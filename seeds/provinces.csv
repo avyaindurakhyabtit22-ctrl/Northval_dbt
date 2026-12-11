@@ -1,0 +1,11 @@
+province_code,province_name,region
+ON,Ontario,Central
+QC,Quebec,Central
+BC,British Columbia,West
+AB,Alberta,West
+MB,Manitoba,West
+SK,Saskatchewan,West
+NS,Nova Scotia,Atlantic
+NB,New Brunswick,Atlantic
+NL,Newfoundland and Labrador,Atlantic
+PE,Prince Edward Island,Atlantic
